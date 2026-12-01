@@ -1,0 +1,24 @@
+{
+  "stage": "data_acquisition",
+  "dataset_used_for_model": "ROA17 Traffic Collisions and Casualties by Month of Year",
+  "reference_datasets_available": {},
+  "source": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ROA17/CSV/1.0/en",
+  "acquisition_mode": "url_or_path",
+  "created_utc": "20261201T192407Z",
+  "raw_path": "/home/runner/work/RoadCollisionMLOps/RoadCollisionMLOps/data/raw/roa17_raw_20261201T192407Z.csv",
+  "sha256": "961929b8e92707be52c68e907bb894b5f82d2e0b298ea9971f931ce259c4b45d",
+  "row_count": 1560,
+  "target_row_count_before_filtering": 260,
+  "columns": [
+    "STATISTIC",
+    "Statistic Label",
+    "TLIST(A1)",
+    "Year",
+    "C01885V02316",
+    "Month of Year",
+    "UNIT",
+    "VALUE"
+  ],
+  "git_sha": "20498302c7599bf7987f74fccdc85eea3a395e6b",
+  "notes": "This manifest provides data lineage for the raw ROA17 dataset. Validation later filters the target to All Fatal and Injury Collisions and removes All months aggregates."
+}
